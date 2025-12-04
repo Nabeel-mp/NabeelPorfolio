@@ -2,7 +2,7 @@ import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 
-export const ThemeToggle = () => {
+export const ThemeToggle = ({ placement }) => {
   const [isDarkMode, setIsDarkMode] = useState(false);
 
   useEffect(() => {
@@ -11,8 +11,8 @@ export const ThemeToggle = () => {
       setIsDarkMode(true);
       document.documentElement.classList.add("dark");
     } else {
-      localStorage.setItem("theme", "light");
       setIsDarkMode(false);
+      localStorage.setItem("theme", "light");
     }
   }, []);
 
@@ -32,8 +32,11 @@ export const ThemeToggle = () => {
     <button
       onClick={toggleTheme}
       className={cn(
-        "fixed max-sm:hidden top-3.5 right-105 z-50 p-2 rounded-full transition-colors duration-300",
-        "focus:outlin-hidden"
+        "p-2 rounded-full transition-all duration-300 focus:outline-none",
+
+        placement === "navbar"
+          ? "bg-background/50 backdrop-blur-sm shadow-md"
+          : "fixed md:hidden top-4 right-4 z-[9999] bg-background/80 shadow-lg backdrop-blur-md"
       )}
     >
       {isDarkMode ? (

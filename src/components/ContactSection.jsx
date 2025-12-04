@@ -20,7 +20,7 @@ export const ContactSection = () => {
 
     const formData = new FormData(e.target);
 
-    formData.append("access_key", "YOUR_ACCESS_KEY_HERE"); 
+    formData.append("access_key", "a27e015e-cbe2-4e63-b17e-e32ceb35a7a4"); 
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
