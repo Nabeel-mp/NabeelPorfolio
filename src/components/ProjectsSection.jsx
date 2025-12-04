@@ -3,32 +3,32 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    description: "A beautiful landing page app using React and Tailwind.",
-    image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS", "Supabase"],
-    demoUrl: "#",
-    githubUrl: "#",
+    title: "Food Delivery App",
+    description:  "A fully responsive food ordering application featuring a modern UI, real-time cart updates, category filtering, wishlist functionality, product search, and order placement. Built with React, TailwindCSS, Context API, and JSON-Server for API simulation.",
+    image: "/projects/project2.png",
+    tags: ["React", "TailwindCSS", "JSON-Server"],
+    demoUrl: "https://foodieapp-sx6q.vercel.app/",
+    githubUrl: "https://github.com/Nabeel-mp/foodieapp.git",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
-    description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
-    image: "/projects/project2.png",
-    tags: ["TypeScript", "D3.js", "Next.js"],
+    title: "Cineverse Movie Ticket Booking (Go Server API)",
+description: 
+  "A real-time chat application with instant messaging, user session handling, online/offline status, message persistence, and WebSocket-powered communication. Backend built using Go, Gin, WebSockets, and PostgreSQL.",
+      image: "/projects/project1.png",
+    tags: ["GoLang", "PostgreSQL", "Templates"],
     demoUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Nabeel-mp/CineverseBooking.git",
   },
   {
     id: 3,
-    title: "E-commerce Platform",
-    description:
-      "Full-featured e-commerce platform with user authentication and payment processing.",
+    title: "Real-Time Chatting Application",
+description: 
+  "A real-time chat application with instant messaging, user session handling, online/offline status, message persistence, and WebSocket-powered communication. Backend built using Go, Gin, WebSockets, and PostgreSQL.",
     image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
+    tags: ["GoLang", "PostgreSQL", "Websocket"],
     demoUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Nabeel-mp/ChatApp.git",
   },
 ];
 
@@ -100,7 +100,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/Nabeel-mp"
           >
             Check My Github <ArrowRight size={16} />
           </a>
